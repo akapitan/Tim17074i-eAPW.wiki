@@ -1,0 +1,1 @@
+Korisnička dokumentacija nalazi se na [linku](https://github.com/foivz/r17074i/blob/master/Datoteke/Korisnicka_dokumentacija%20.pdf) .
